@@ -51,3 +51,10 @@ The notebook downloads the data by itself and runs in a few minutes.
 - 60 patients with unknown 5-year outcome were removed
 - Deaths may include other causes than breast cancer
 - No test on patients from another hospital
+
+## Sources
+
+- Data: Curtis et al. (2012), *Nature*, METABRIC study
+- Prepared file: Katzman et al. (2018), [DeepSurv](https://github.com/jaredleekatzman/DeepSurv)
+- Gene order: [CoxKAN paper](https://arxiv.org/abs/2409.04290)
+- SHAP: Lundberg and Lee (2017)
