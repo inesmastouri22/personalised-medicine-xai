@@ -31,3 +31,7 @@ Only **22%** of the patients keep the same main reason in at least 80% of the ru
 | Main reason changes in more than half of the runs | 35% of the patients |
 
 **Stable does not mean causal.** Chemotherapy always "raises" the predicted risk, because it was given to patients with more aggressive tumours. It does not show that the treatment is harmful.
+
+## A data problem I found
+
+The columns in the file have no names. Many papers list the genes as MKI67, EGFR, PGR, ERBB2, but this order does not fit the values. The order that fits known biology is **EGFR, PGR, ERBB2, MKI67** (see Step 3 in the notebook). With the wrong names, the explanations would be wrong too.
