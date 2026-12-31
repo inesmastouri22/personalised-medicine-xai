@@ -44,3 +44,10 @@ jupyter notebook personalised_medicine_xai.ipynb
 ```
 
 The notebook downloads the data by itself and runs in a few minutes.
+
+## Limits
+
+- Tumour size, stage and lymph nodes are not in the data
+- 60 patients with unknown 5-year outcome were removed
+- Deaths may include other causes than breast cancer
+- No test on patients from another hospital
