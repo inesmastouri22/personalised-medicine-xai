@@ -19,3 +19,15 @@ I trained the model 30 times on slightly different patients and explained the sa
 Only **22%** of the patients keep the same main reason in at least 80% of the runs.
 
 ![One patient with uncertainty](figures/patient_uncertainty.png)
+
+## Main results
+
+| Question | Answer |
+|---|---|
+| How good is the model? | Modest: test AUC 0.69 (0.5 = guessing) |
+| Is random forest better than logistic regression? | No, both reach 0.69 |
+| Largest effects | Age, PGR, MKI67 |
+| Same main reason in 80% or more of the runs | 22% of the patients |
+| Main reason changes in more than half of the runs | 35% of the patients |
+
+**Stable does not mean causal.** Chemotherapy always "raises" the predicted risk, because it was given to patients with more aggressive tumours. It does not show that the treatment is harmful.
